@@ -1,14 +1,14 @@
 # AI Assisted Development
 
- - [Introduction](#introduction)
-     - [Why Laravel for AI Development?](#why-laravel-for-ai-development)
- - [Laravel Boost](#laravel-boost)
-     - [Installation](#installation)
-     - [Available Tools](#available-tools)
-     - [AI Guidelines](#ai-guidelines)
-     - [Agent Skills](#agent-skills)
-     - [Documentation Search](#documentation-search)
-     - [Agents Integration](#agents-integration)
+- [Introduction](#introduction)
+   - [Why Laravel for AI Development?](#why-laravel-for-ai-development)
+- [Laravel Boost](#laravel-boost)
+   - [Installation](#installation)
+   - [Available Tools](#available-tools)
+   - [AI Guidelines](#ai-guidelines)
+   - [Agent Skills](#agent-skills)
+   - [Documentation Search](#documentation-search)
+   - [Agents Integration](#agents-integration)
 
 <a name="introduction"></a>
 ## Introduction
